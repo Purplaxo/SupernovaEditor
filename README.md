@@ -7,8 +7,7 @@ Consider supporting me and the project! All donations are really appreciated ❤
 # Supernova Editor
 A VSRG chart editor built on the LOVE2D framework.
 
-<img width="800" height="493" alt="Gif showcasing the editor and the preview." src="https://github.com/user-attachments/assets/a59c5b6c-0156-4ec7-a5cd-44c66106291a" />
-
+<img width="599" height="328" alt="Gif showcasing the editor and the preview." src="https://github.com/user-attachments/assets/a42c5b17-03af-49f7-960f-40cfdc6a6a2e" />
 
 Supported/Planned features:
 - [x] Windows, macOS, Linux, iOS, Android support
@@ -17,13 +16,16 @@ Supported/Planned features:
 - [x] MMWS, SUS, USC, LevelData supported Importing & LevelData Exporting with Compatibilty Warning mode, and new editor Chart type
 - [x] SV's (timescale) and SF's (scroll speed)
 - [x] Preview
+- [x] MV Support & MP4 Chart rendering (Rendering not available on mobile)
+- [x] Song Browser
 - [x] Layers & Dynamic Stages
 - [x] Skill/Fever events
 - [x] Editor Themes
 - [ ] .pjsk support
 - [ ] (Possible script macros?)
 
-<img width="1918" height="1022" alt="Screenshot 2026-10-23 at 05 25 38" src="https://github.com/user-attachments/assets/c7db26a2-a1d4-49b9-8130-5683691c8c80" />
+<img width="1920" height="1021" alt="Screenshot 2026-11-17 at 03 50 56" src="https://github.com/user-attachments/assets/a3f7fa6d-2973-478a-a607-cd4457d81b9d" />
+
 
 ### SV Keyframes
 These function like timescale markers, although they have a few major differences. You can place multiple keyframes on the span of 6 lanes. Another difference is the fact that you can click and drag upwards to create a "long" keyframe, which will interpolate\* the sv value (by whatever easing you choose). How it works is whatever value you input into the long keyframe will be the *end* value. The *start* value is the value that was before, or the value that was set as the "Start Value". This SV system might change in the future so beware of that.
@@ -41,7 +43,7 @@ The image above does the same thing as before. It interpolates from the start va
 ### SF Keyframes
 These function like SV's but they change scroll speed.
 
-<img width="632" height="467" alt="Screenshot 2026-09-12 at 12 13 13" src="https://github.com/user-attachments/assets/0ad9f459-2c59-43b9-a9d7-02141d8e9264" />
+<img width="316" height="234" alt="Screenshot 2026-09-12 at 12 13 13" src="https://github.com/user-attachments/assets/0ad9f459-2c59-43b9-a9d7-02141d8e9264" />
 
 
 ### Compatibility Warning Mode (beta)
@@ -57,12 +59,12 @@ You can hold shift while scrolling to scroll in a fancier way, and press alt to 
 
 # Mobile
 
-⚠️**Before reading any further**⚠️, when you open the mobile editor for the first time, **CONFIGURE SAFE DIVISIONS** to not have UI outside of your screen borders
+⚠️**Before reading any further**⚠️, when you open the mobile editor for the first time, **CONFIGURE SAFE AREAS** to not have UI outside of your screen borders
 
 The mobile version of the chart editor is available in [Releases](https://github.com/Purplaxo/SupernovaEditor/releases). It features almost every feature from the PC version. 
 
-<img width="292" height="633" alt="IMG_0549" src="https://github.com/user-attachments/assets/b3c56b23-299d-4031-b7fc-1042a7f4c851" />
-<img width="633" height="292" alt="IMG_0550" src="https://github.com/user-attachments/assets/bf61839b-e217-4cbf-8e24-1a70dc17e832" />
+<img width="292" height="633" alt="IMG_0549" src="https://github.com/user-attachments/assets/bd371054-a88c-4abf-8779-382771e741bc" />
+<img width="633" height="292" alt="IMG_0550" src="https://github.com/user-attachments/assets/866962c1-cecb-4ea0-a5ca-eb321f256beb" />
 
 ### Gestures
 
@@ -76,40 +78,42 @@ The mobile version of the chart editor is available in [Releases](https://github
 
 # Downloads
 
-⚠️ **Warning**: This tool is in its early stages of development. If you experience any bugs, please report them [here](https://github.com/Purplaxo/SupernovaEditor/issues).
-> This tool was partially assisted by AI for very obscure and time consuming tasks. If you don't like it, don't use it. Nobody is forcing you to.
+⚠️ **Warning**: This software is in its early stages of development. If you experience any bugs, please report them [here](https://github.com/Purplaxo/SupernovaEditor/issues).
+> This software was assisted in coding by AI. If you don't like it, don't use it. Nobody is forcing you to. Designs, functionality, ideas, and UI are designed and planned out in Figma by me. No textures have ever been created or modified using generative AI.
 
-You can find download files in [Releases](https://github.com/Purplaxo/SupernovaEditor/releases)
+Fun fact: Supernova was forked from a different original editor I made for a different project. The original theme comes directly from that editor as a memory of where I started.
 
-Linux needs to do some terminal shenanigans:
+**You can find download files in [Releases](https://github.com/Purplaxo/SupernovaEditor/releases)**
+
+Linux probably needs to do some terminal shenanigans:
 - `chmod +x /path/to/appimage`
 - if opening the file doesnt work, run the appimage through the terminal
 - if THAT doesn't work, install love2d systemwide and run `love /path/to/appimage` (Love is bundled in the appimage though)
-I'm not sure about these steps since i haven't tested this on my own (i don't have linux). If you find an easier way of opening this editor, let me know.
+I'm not sure about these steps since I haven't tested this on my own (I don't have a computer running Linux). If you find an easier way of opening this editor, let me know.
 
 ### iOS
 
 You need to sideload the `.ipa` file. Find out how to sideload apps with tools like AltStore [here](https://www.reddit.com/r/sideloaded/comments/1ak3x9t/how_to_sideload_application_on_ios_ipados/). (Use these sideloading services at your own risk, I'm not affiliated with them.)
 
-Once you wanna use the editor filesystem, open up the app "Files" on your iPhone, and go to "On My iPhone" > "Supernova". You can find Autosaves, Exports, Audio and Charts there.
+Mobile local editor filesystem is usually located and found in "On My iPhone" > "Supernova" in the files app. You can find Autosaves, Exports, Audio, Charts, Jackets, Settings and Translation files there.
 
 ### Android
 
 Open the `.apk` file found in releases. 
 
-Once you wanna use the editor filesystem, open up your file explorer, and go to "Internal storage" > "Android" > "media" > "com.nova". You can find Autosaves, Exports, Audio and Charts there.
+Mobile local editor filesystem is usually located and found in "Internal storage" > "Android" > "media" > "com.nova" in your phones designated files app if it has one. You can find Autosaves, Exports, Audio, Charts, Jackets, Settings and Translation files there.
 
 ### Modding/Licensing
 
-> I'm not allowing any Lua code in this repository to be copied, modified, distributed, datamined, or used to create derivative works by anyone, unless i say otherwise. This will probably change in the future.
-> Although i grant permission to modify/replace assets (only files ending in: .png .txt .scp .ttf .otf .mp3).
+[License](https://github.com/Purplaxo/SupernovaEditor/blob/main/LICENSE.md)
+> Might be modified in the future.
 
-I'm open to adding suggestions. Create them [here](https://github.com/Purplaxo/SupernovaEditor/issues) with the suggestions tag.
+I'm open to adding suggestions. Create them [in the discord server](https://discord.gg/P6RHTAQvAw).
 
 ### Other
 
 Join the discord server: https://discord.gg/P6RHTAQvAw
 
-> If i haven't credited someone - sorry, please inform me.
+> If you believe an attribution or license notice is missing or inaccurate, please contact me so it can be reviewed and corrected.
 
-> I have not copied any code from any other tools, only used tools as reference for a few things.
+> Any third-party code and assets are covered by their own licenses. Mentions are found in [License](https://github.com/Purplaxo/SupernovaEditor/blob/main/LICENSE.md).
