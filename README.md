@@ -21,8 +21,9 @@ Supported/Planned features:
 - [x] Layers & Dynamic Stages
 - [x] Skill/Fever events
 - [x] Editor Themes
+- [x] Scripts and Variable property conditions
 - [ ] .pjsk support
-- [ ] (Possible script macros?)
+
 
 <img width="1920" height="1021" alt="Screenshot 2026-11-17 at 03 50 56" src="https://github.com/user-attachments/assets/a3f7fa6d-2973-478a-a607-cd4457d81b9d" />
 
